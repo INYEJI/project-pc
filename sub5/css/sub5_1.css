@@ -1,0 +1,114 @@
+@charset "UTF-8";
+#content .content_area {
+    width: 1440px;
+    padding: 150px 0;
+    margin: 0 auto;
+}
+.content_area .content_intro{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid #ccc;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 100px;
+}
+
+.content_area .content_intro .content_search .search_input {
+  flex: 1;                   /* 남는 폭 전부 차지 */
+  min-width: 0;
+  border: 1px solid #ccc;
+  outline: none;
+  background: transparent;
+  padding: 10px 20px;
+  font-size: 1.3rem;
+  color: var(--color-font);
+  -webkit-appearance: none;
+  appearance: none;
+  background: var(--color-sub);
+  margin-right: 20px;
+}
+.content_area .content_intro .content_search .search_btn{
+    font-size: 1.2rem;
+    color: #fff;
+    background: var(--color-main);
+    padding: 10px 20px;
+}
+
+.content_area .content_list{
+    margin: 0 auto;
+}
+.content_area .content_list ul{
+    display: flex;
+    flex-direction: column;
+}
+.content_area .content_list ul li{
+    display: flex;
+    flex-direction: row;
+    gap: 70px;
+    padding: 30px 0;
+    border-bottom: 1px solid #ccc;
+}
+.content_area .content_list ul li img{
+    width: 450px;
+    height: 230px;
+}
+.content_area .content_list ul li .content_detail{
+    display: flex;
+    flex-direction: column;
+}
+.content_area .content_list ul li .content_detail strong{
+    font-size: 1.7rem;
+    color: var(--color-font);
+    display: block;
+    margin-bottom: 20px;
+}
+.content_area .content_list ul li .content_detail p{
+    font-size: 1.3rem;
+}
+.content_area .content_list ul li .content_detail span{
+    margin-top: auto;
+}
+.pagination{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  margin-top:50px;
+  margin-bottom: 70px;
+}
+.pagination .page_btn{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  width:40px;
+  height:40px;
+  padding:0 10px;
+  border:1px solid #ccc;
+  background:#fff;
+  font-size:1.2rem;
+  font-weight:400;
+  color:#5d5754;
+  line-height:1;
+  cursor:pointer;
+  transition:border-color .15s,color .15s,background .15s;
+}
+.pagination .page_btn:hover,
+.pagination .page_btn:focus-visible{
+  border-color:var(--color-main);
+  color:var(--color-main);
+}
+.pagination .page_btn.active,
+.pagination .page_btn.active:hover{
+  background:var(--color-main);
+  border-color:var(--color-main);
+  color:#fff;
+  font-weight:700;
+  cursor:default;
+}
+.pagination .page_btn:disabled{
+  border-color:#eee8e1;
+  color:#cfc8bf;
+  cursor:default;
+}

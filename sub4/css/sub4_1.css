@@ -1,0 +1,20 @@
+@charset "UTF-8";
+/* 공시정보의 본문 영역 */
+/*슬로건*/
+#content .content_area p{
+    text-align: center;
+    font-size: 1.8rem;
+    font-weight: 500;
+    margin-bottom: 50px;
+    color: var(--color-font);
+}
+/*표*/
+#content .content_area .disclosure_item{
+    width: 1440px;
+    margin: 0 auto;
+    padding: 150px;
+}
+iframe {
+    display: block;
+    margin: 0 auto;
+}

@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>네오팜:검색결과</title>
+    <link rel="shortcut icon" type="image/x-icon"  href="../favicon.ico">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200">
+    <script src="https://kit.fontawesome.com/ebc3f60c75.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="../css/common.css">
+    <link rel="stylesheet" href="./css/search_result.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.css">
+  </head>
+  <body data-path="../data/">
+    <div id="skipNav">
+      <a href="#content">본문 바로가기</a>
+      <a href="#gnb">내비게이션 바로가기</a>
+    </div>
+
+    <div id="wrap">
+      <header id="headerArea">
+      </header>
+      
+        <main id="content">
+            <article>
+                <div class="content_back">
+                    <div class="title_area">
+                        <h2>SEARCH RESULTS</h2>
+                        <div>
+                            <p><strong class="search_word"></strong>검색결과 <strong class="total">0</strong> 건</p>
+                            <form id="result_search_form" role="search">
+                                <label for="result_product_name"><span class="material-symbols-outlined">search</span></label>
+                                <input class="result_search_input" type="search" id="result_product_name" name="product_name" required placeholder="다시 검색하기">
+                                <button type="submit" class="result_search_btn">검색 &rarr;</button>
+                            </form>
+                        </div>
+                        <ul class="summary tab">
+                            <li><a class="active" href="#">전체</a><span></span></li>
+                            <li><a href="#result_page_products">상품</a></li>
+                            <li><a href="#brand">브랜드</a></li>
+                            <li><a href="#tech">성분·기술</a></li>
+                        </ul>
+                    </div>
+                </div>
+                    <div class="content_area">
+                        <div class="product">
+                            <aside class="filter">
+                                <h3 class="hidden">카테고리</h3>
+                                <span class="tit">필터</span>
+                                <div>
+                                    <strong>제품 유형</strong>
+                                    <label>
+                                        <input type="checkbox" name="product_type" value="크림">
+                                        <span>크림</span>
+                                    </label>
+                                    <label>
+                                        <input type="checkbox" name="product_type" value="로션">
+                                        <span>로션</span>
+                                    </label>
+                                    <label>
+                                        <input type="checkbox" name="product_type" value="워시">
+                                        <span>워시</span>
+                                    </label>
+                                    <label>
+                                        <input type="checkbox" name="product_type" value="클렌저">
+                                        <span>클렌저</span>
+                                    </label>
+                                    <label>
+                                        <input type="checkbox" name="product_type" value="오일">
+                                        <span>오일</span>
+                                    </label>
+                                    <label>
+                                        <input type="checkbox" name="product_type" value="미스트">
+                                        <span>미스트</span>
+                                    </label>
+                                    <label>
+                                        <input type="checkbox" name="product_type" value="선">
+                                        <span>선케어</span>
+                                    </label>
+                                </div>
+                                <div>
+                                    <strong>피부 고민</strong>
+                                    <label>
+                                        <input type="checkbox" name="skin_concern" value="보습">
+                                        <span>보습</span>
+                                    </label>
+                                    <label>
+                                        <input type="checkbox" name="skin_concern" value="진정">
+                                        <span>진정</span>
+                                    </label>
+                                    <label>
+                                        <input type="checkbox" name="skin_concern" value="민감">
+                                        <span>민감 피부</span>
+                                    </label>
+                                    <label>
+                                        <input type="checkbox" name="skin_concern" value="트러블">
+                                        <span>트러블 케어</span>
+                                    </label>
+                                    <label>
+                                        <input type="checkbox" name="skin_concern" value="브라이트닝">
+                                        <span>브라이트닝</span>
+                                    </label>
+                                    <label>
+                                        <input type="checkbox" name="skin_concern" value="탄력">
+                                        <span>탄력</span>
+                                    </label>
+                                </div>
+                            </aside>
+                            <section id="result_page_products" class="result_product_list result_page_products">
+                                <h3 class="hidden">상품검색결과</h3>
+                                <span class="tit">상품</span>
+                                <ul></ul>
+                                <!-- 페이지네이션 -->
+                                <div class="result_pagination"></div>
+                            </section>
+                        </div>
+                        <section id="tech" class="tech">
+                            <h3 class="hidden">성분·기술</h3>
+                            <span class="tit">성분·기술</span>
+                            <ul>
+                                <li>
+                                    <span>TECHNOLOGY</span>
+                                    <div>
+                                        <strong>MLE® 다중층 유화 기술</strong>
+                                        <p>피부 지질과 유사한 라멜라 구조를 구현해 손상된 장벽을 빠르게 회복시키는 네오팜의 독자 기술입니다.</p>
+                                        <span>특허 기술</span>
+                                    </div>
+                                </li>
+                                <li>
+                                    <span>CLINICAL</span>
+                                    <div>
+                                        <strong>아토팜 MLE 크림 72시간 보습 지속 임상</strong>
+                                        <p>건조 피부 대상 인체적용시험에서 사용 72시간 후에도 피부 수분량이 유지되는 것을 확인했습니다.</p>
+                                        <span>2025.11</span>
+                                    </div>
+                                </li>
+                                <li>
+                                    <span>INGREDIENT</span>
+                                    <div>
+                                        <strong>유사 세라마이드 PC-9S</strong>
+                                        <p>피부 본연의 세라마이드와 구조가 유사한 성분으로, 연약한 아기 피부의 보호막을 채워 줍니다.</p>
+                                        <span>핵심 성분</span>
+                                    </div>
+                                </li>
+                            </ul>
+                        </section>
+                        <section id="brand" class="brand">
+                            <h3 class="hidden">브랜드</h3>
+                            <span class="tit">브랜드</span>
+                            <div  class="brand_item" data-brand="AT">
+                                <img src="../images/04_brand/atopalm/images.png" alt="">
+                                <div>
+                                    <span>ATOPALM</span>
+                                    <strong>아토팜</strong>
+                                    <p>연약한 아기 피부를 위한 MLE 보습 솔루션. <br>태어나는 순간부터 함께하는 피부 과학.</p>
+                                    <a href="../sub2/sub2_1.html">브랜드 바로가기 →</a>
+                                </div>
+                            </div>
+                             <div class="brand_item" data-brand="RB">
+                                <img src="../images/04_brand/realbarrier/images.png" alt="">
+                                <div>
+                                    <span>REALBARRIER</span>
+                                    <strong>리얼베리어</strong>
+                                    <p>무너진 피부 장벽을 위한 전문적인 보습 솔루션. <br>건강한 피부의 힘을 되찾는 피부 과학.</p>
+                                    <a href="../sub2/sub2_2.html">브랜드 바로가기 →</a>
+                                </div>
+                            </div>
+                            <div class="brand_item" data-brand="ZR">
+                                <img src="../images/04_brand/zeroid/images.jpg" alt="">
+                                <div>
+                                    <span>ZEROID</span>
+                                    <strong>제로이드</strong>
+                                    <p>민감하고 건조한 피부를 위한 전문 보습 솔루션. <br>피부 장벽의 건강을 생각하는 더마 케어.</p>
+                                    <a href="../sub2/sub2_3.html">브랜드 바로가기 →</a>
+                                </div>
+                            </div>
+                            <div class="brand_item" data-brand="DB">
+                                <img src="../images/04_brand/dermab/dermab_logo.png" alt="">
+                                <div>
+                                    <span>DERMA:B</span>
+                                    <strong>더마비</strong>
+                                    <p>매일 편안한 피부를 위한 데일리 보습 솔루션. <br>온 가족의 피부를 촉촉하게 지키는 바디 케어.</p>
+                                    <a href="../sub2/sub2_4.html">브랜드 바로가기 →</a>
+                                </div>
+                            </div>
+                        </section>
+                    </div>
+            </article>
+        </main>
+      <footer id="footerArea">
+      </footer>
+    </div>
+     <script src="../js/jquery-1.12.4.min.js"></script>
+    <script src="../js/jquery-migrate-1.4.1.min.js"></script>
+    <script src="../js/jquery.easing.1.3.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.js"></script>
+    <script src="../js/brand_swiper.js"></script>
+    <script src="../js/move2.js"></script>
+    <script>
+      $('#headerArea').load('../common/sub_header.html',function(){
+        $.getScript('../js/fullnav.js');
+      });
+
+      $('#footerArea').load('../common/sub_footer.html',function(){
+        $.getScript('../js/select.js'); 
+      });
+    </script>
+    <script src="../js/brand_media.js"></script>
+    <script src="../js/product_data.js"></script>
+    <script src="../js/search.js"></script>
+    <script src="./js/search_result.js"></script>
+    <script src="../js/count.js"></script>
+  </body>
+</html>

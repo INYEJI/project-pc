@@ -1,0 +1,187 @@
+@charset "UTF-8";
+/* 연혁 본문 내용 */
+/*슬로건*/
+#content .content_area > p{
+    font-size: 1.8rem;
+    text-align: center;
+    font-weight: 500;
+    color: var(--color-font);
+    margin-bottom: 50px;
+}
+#content .content_area .tabs{
+    width: 1440px;
+    margin: 0 auto;
+    padding: 150px 0;
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+#content .content_area .tabs li{
+    width: 200px;
+    text-align: center;
+    border: 1px solid #ccc;
+    font-size: 1.5rem;
+}
+#content .content_area .tabs li a{
+    display: block;
+    padding: 15px;
+    color: var(--color-font);
+    transition: all .5s;
+}
+#content .content_area .tabs li:hover a,
+#content .content_area .tabs a.active{
+    background-color: var(--color-main);
+    color: #fff;
+}
+#content .content_area img{
+    display: block;
+    margin: 0 auto;
+    width: 1440px;
+}
+
+/* 상단에 고정 sticky menu */
+#content .content_area .navBox.navOn {
+    position: fixed;
+    width: 210px;
+    z-index:100;
+    left: 0;
+    top: 0;
+}
+#content .content_area .navOn .tabs{
+    display: block;
+}
+/* 메뉴 활성화 spy */
+/* .navBox ul li a.spy{
+    background-color: var(--color-main);
+    color: #fff;
+} */
+
+
+/* 히스토리 */
+#content .content_area .history{
+    width: 1440px;
+    margin: 0 auto;
+    padding: 150px 0;
+    position: relative;
+}
+#content .content_area .history ul{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    width: 100%;
+    padding: 50px 0;
+}
+#content .content_area .history ul::after{
+    display: block;
+    content: '';
+    position: absolute;
+    width: 1px;
+    top: 0;
+    bottom: 0;
+    background-color: #ccc;
+    left: 50%;
+}
+#content .content_area .history ul li{
+    width: 50%;
+    box-sizing: border-box;
+    position: relative;
+    margin-bottom: 150px;
+}
+#content .content_area .history ul li:nth-child(even){
+    left: 50%;
+    padding-left: 60px;
+    text-align: left;
+}
+#content .content_area .history ul li:nth-child(odd){
+    left:  0;
+    padding-right: 60px;
+    text-align: right;
+}
+
+#content .content_area .history ul li dl{
+    display: flex;
+    flex-direction: column;
+}
+#content .content_area .history ul li dl dt{
+    font-size: 1.7rem;
+    color: var(--color-font);
+    font-weight: 700;
+    position: relative;
+    margin-bottom: 10px;
+    transition: color .3s ease;
+}
+#content .content_area .history ul li.active dl dt{
+    color: var(--color-main);
+}
+#content .content_area .history ul li dl dt::after{
+    display: block;
+    content: '';
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: #999;
+    outline: 2px solid #ccc;
+    outline-offset: 5px;
+    z-index: 10;
+    right: -70px;
+    top: 10px;
+    transition: all .3s ease;
+}
+#content .content_area .history ul li.active dl dt::after{
+    background-color: var(--color-main);
+    outline: 2px solid var(--color-main);
+    transform: scale(1.1);
+}
+#content .content_area .history ul li:nth-child(even) dl dt::after{
+    left: -70px;
+}
+#content .content_area .history ul li dl dd{
+    font-size: 1.2rem;
+    color: #333;
+    white-space: normal;
+    overflow-wrap: break-word;
+}
+#content .content_area .history ul li dl span{
+    font-size: 1rem;
+    color: #999;
+    white-space: normal;
+}
+dd span {
+    margin: 7px;
+}
+
+/* 히스토리 이미지 */
+#content .content_area .history .history_img img{
+    width: 450px;
+    height: 250px;
+    position: absolute;
+    z-index: 10;
+    display: block;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+#content .content_area .history .history_img .img1{
+    top:400px;
+    left: 200px;
+}
+#content .content_area .history .history_img .img2{
+    top:1300px;
+    right: 200px;
+}
+#content .content_area .history .history_img .img3{
+    top:2000px;
+    left: 200px;
+}
+#content .content_area .history .history_img .img4{
+    top:950px;
+    left: 200px;
+}
+#content .content_area .history .history_img .img5{
+    top:2300px;
+    right: 200px;
+}
+#content .content_area .history .history_img .img6{
+    top:3150px;
+    left: 200px;
+}

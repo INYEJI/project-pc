@@ -1,0 +1,219 @@
+@charset "UTF-8";
+/* 복리후생 영역 */
+/*슬로건*/
+
+#content .content_area .intro p:nth-of-type(1){
+    text-align: center;
+    font-size: 1.8rem;
+    color: var(--color-font);
+    font-weight: 500;
+    margin-bottom: 50px;
+}
+#content .content_area .intro p:nth-of-type(2){
+    text-align: center;
+    font-size: 1.5rem;
+    color: #666;
+    margin-bottom: 70px;
+}
+#content .content_area .intro ul{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 50px;
+    margin-bottom: 100px;
+}
+#content .content_area .intro ul li{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    box-shadow: 1px 1px 10px rgba(0, 0, 0, .2);
+    border-radius: 10px;
+    padding: 20px 30px;
+}
+#content .content_area .intro ul li .svg-inline--fa{
+    font-size: 2rem;
+    color: var(--color-main);
+}
+#content .content_area .intro ul li strong{
+    font-size: 1.2rem ;
+    color: var(--color-point);
+}
+
+
+/* 복리후생 본문 */
+#content .content_area .benefits{
+    background-color: var(--color-back1);
+    margin: 0 auto;
+    padding: 150px 100px;
+    margin-bottom: 100px;
+    position: relative;
+}
+/* 서브탭 */
+#content .content_area .benefits_tap ul{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 100px;
+}
+#content .content_area .benefits_tap ul li a{
+    text-align: center;
+    background-color: #fff;
+    padding: 10px 25px;
+    border-radius: 15px;
+    font-size: 1.3rem;
+}
+#content .content_area .benefits_tap ul li:hover a,
+#content .content_area .benefits_tap ul li .active{
+    background-color: var(--color-point);
+    color: #fff;
+}
+
+#content .content_area .benefits > ul {
+    display: grid;
+    grid-template-columns: repeat(2,650px);
+    justify-content: center;
+    gap: 60px;
+    padding: 30px;
+}
+#content .content_area .benefits > ul > li{
+    border: 1px solid #ccc;
+    border-left: 3px solid var(--color-main);
+    padding: 30px;
+    background-color: #f8f8f8;
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    box-shadow: 1px 1px 10px 1px rgba(0, 0, 0, .2);
+    transition: all .3s ease;
+}
+#content .content_area .benefits > ul > li:hover{
+    transform: scale(1.02);
+}
+#content .content_area .benefits > ul li .svg-inline--fa{
+    font-size: 2rem;
+    color: #fff;
+    background-color: var(--color-main);
+    padding: 20px;
+    border-radius: 50%;
+}
+#content .content_area .benefits dl{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 10px;
+}
+#content .content_area .benefits dl dt{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+#content .content_area .benefits dl dd{
+    display: flex;
+    flex-direction: column;
+}
+#content .content_area .benefits dl dd ul{
+    list-style-type: disc;
+}
+#content .content_area .benefits .hashtag{
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    margin-top : 15px;
+}
+
+#content .content_area .benefits strong{
+    font-size: 1.4rem;
+    color: var(--color-font);
+}
+#content .content_area .benefits .benefit_name{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+#content .content_area .benefits .benefit_name span{
+    font-size: 1.1rem;
+    color: var(--color-point);
+}
+#content .content_area .benefits dl dt > span{
+    background-color: rgba(205, 200, 205, 0.2);
+    padding: 5px;
+    border-radius: 10px;
+}
+#content .content_area .benefits .hashtag span{
+    color: var(--color-font);
+    background-color: var(--color-sub);
+    border-radius: 25px;
+    padding: 5px;
+}
+
+/* 네오팜 라이프 본문 */
+#content .content_area .life{
+    width: 1440px;
+    margin: 0 auto;
+    padding: 70px 0;
+    margin-bottom: 150px;
+}
+#content .content_area .life > div{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 0 50px;
+}
+#content .content_area .life > div span{
+    color: var(--color-main);
+}
+#content .content_area .life > div strong{
+    color: var(--color-font);
+    font-size: 2rem;
+}
+#content .content_area .life > div p{
+    font-size: 1.4rem;
+    margin-bottom: 50px;
+}
+#content .content_area .life ul{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 100px;
+}
+#content .content_area .life li{
+    position: relative;
+    border-radius: 15px;
+    box-shadow: var(--box-shadow2);
+}
+#content .content_area .life ul li::after {
+    content: "";
+    position: absolute;
+    border-radius: 15px;
+    z-index: 1;
+    inset: 0;
+
+    background: linear-gradient(
+        to top,
+        rgba(0, 0, 0, 0.65) 0%,
+        rgba(0, 0, 0, 0.15) 55%,
+        transparent 100%
+    );
+}
+#content .content_area .life ul img{
+    border-radius: 15px;
+}
+#content .content_area .life ul div{
+    position: absolute;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    left:15px;
+    bottom:20px;
+}
+#content .content_area .life ul div span{
+    color: #FFDAD6;
+}
+#content .content_area .life ul div p,
+#content .content_area .life ul div strong {
+    color: #fff;
+}

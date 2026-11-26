@@ -1,0 +1,6 @@
+.env
+# Local Netlify folder
+.netlify
+
+# DART API Key
+/api/config.php

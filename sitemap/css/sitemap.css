@@ -1,0 +1,71 @@
+#content{
+    width: 100%;
+    padding: 150px 0;
+    margin: 0 auto;
+}
+#content .content_area{
+    width: 1440px;
+    margin: 0 auto;
+}
+#content .content_area span{
+    font-size: 1.2rem;
+    color: var(--color-main);
+    letter-spacing: 4px;
+}
+#content .content_area h2{
+    font-size: 3rem;
+    color: var(--color-font);
+    font-weight: 800;
+    margin-bottom: 100px;
+    display: block;
+    position: relative;
+}
+#content .content_area h2::before{
+    display: block;
+    position: absolute;
+    content: '네오팜의 모든 페이지를 한눈에 확인하세요.';
+    font-size: 1rem;
+    color: #999;
+    font-weight: 400;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+}
+#content .content_area h2::after{
+    display: block;
+    content: '';
+    width: 100%;
+    height: 1px;
+    background: var(--color-font);
+    position: absolute;
+    top: 100px;
+}
+#content .content_area .content_inner{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 20px;
+}
+#content .content_area .content_inner .sub{
+    width: 100%;
+    margin: 0 auto;
+    margin-bottom: 50px;
+}
+#content .content_area .content_inner .sub strong{
+    display: block;
+    font-size: 1.75rem;
+    color: var(--color-font);
+    margin-bottom: 10px;
+}
+#content .content_area .content_inner .sub ul li a{
+    display: block;
+    font-size: 1.3rem;
+    padding: 7px;
+    color: #666;
+}
+#content .content_area .content_inner .sub ul li a:hover{
+    color: var(--color-main);
+    font-weight: 600;
+}
+#content .content_area .content_inner .sub_etc strong{
+    color: #666;
+}

@@ -1,0 +1,73 @@
+@charset "UTF-8";
+/* 연구소 이야기 본문영역 */
+#content .content_area > p{
+    text-align: center;
+    font-size: 1.8rem;
+    color: var(--color-point);
+    font-weight: 500;
+    margin-bottom: 200px;
+    position: relative;
+}
+
+#content .content_area > p::after{
+    display: block;
+    content: '';
+    width: 100px;
+    height: 2px;
+    background-color: var(--color-point);
+    position: absolute;
+    left: 900px;
+    top: 200px;
+}
+
+#content .content_area div{
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    margin-bottom: 150px;
+}
+#content .content_area div p{
+    text-align: center;
+    font-size: 1.5rem;
+}
+#content .content_area div p:nth-of-type(3){
+    font-size: 1.6rem;
+    color: var(--color-font);
+    font-weight: 500;
+}
+#content .content_area img{
+    display: block;
+    margin: 0 auto;
+    margin-bottom: 200px;
+}
+#content .content_area ul{
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    margin-bottom: 150px;
+    gap: 150px
+}
+#content .content_area ul li{
+    width: 350px;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    border: 1px solid #ccc;
+    font-size: 1.3rem;
+    box-shadow: var(--box-shadow1);
+}
+#content .content_area ul li span{
+    font-size: 4rem;
+    color: var(--color-main);
+}
+#content .content_area ul li strong{
+    font-size: 2rem;
+    color: var(--color-font);
+}

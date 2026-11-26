@@ -1,0 +1,225 @@
+@charset "UTF-8";
+/* 사업소개의 본문 영역 */
+/*슬로건*/
+#content .content_area > p{
+    font-size: 2rem;
+    text-align: center;
+    font-weight: 700;
+    color: var(--color-font);
+    margin-bottom: 50px;
+}
+#content .content_area > p:nth-of-type(2) {
+    font-size: 1.6rem;
+    font-weight: normal;
+    margin-bottom: 150px;
+}
+/* vision 영역 */
+#content .vision{
+    width: 1440px;
+    margin: 0 auto;
+    padding: 150px 0;
+    display: flex;
+    gap: 300px;
+    position: relative;
+}
+#content .vision::after{
+    content: '';
+    display: block;
+    width: 1400px;
+    height: 1px;
+    background-color: #ccc;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+#content .vision .sub_tit{
+    display: flex;
+    flex-direction: column;
+}
+#content .vision strong{
+    color: var(--color-main);
+    font-weight: 700;
+    font-size: 2rem;
+}
+#content .vision h3{
+    color: var(--color-font);
+    font-weight: 700;
+    font-size: 2.5rem;
+    position: relative;
+}
+#content .vision h3::after{
+    content: 'VISION';
+    display: block;
+    font-size: 5rem;
+    color: rgba(224, 7, 24, 0.1);
+    position: absolute;
+    top: -100px;
+    left: 0;
+}
+#content .vision div{
+    display: flex;
+    flex-direction: column;
+}
+#content .vision div p{
+    font-size: 1.4rem;
+    color: var(--color-font);
+    font-weight: 700;
+}
+#content .vision div > p:nth-of-type(2){
+    font-size: 1.2rem;
+    color: #666;
+    margin-bottom: 100px;
+}
+#content .vision ul {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 200px;
+    margin: 30px 0;
+    padding: 0 100px;
+    position: relative;
+}
+
+#content .vision ul::after{
+    content: "";
+    display: block;
+    position: absolute;
+    width: 930px;
+    height: 1px;
+    background-color: var(--color-sub);
+    left: 0;
+    bottom: 180px
+}
+
+#content .vision ul::before{
+    content: "";
+    display: block;
+    position: absolute;
+    width: 930px;
+    height: 1px;
+    background-color: var(--color-sub);
+    left: 0;
+    top: 180px;
+}
+
+#content .vision ul li{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 1.4rem;
+    color: var(--color-font);
+    gap: 10px;
+    position: relative;
+}
+#content .vision ul li:not(:last-child)::after{
+  content: "";
+  display: block;
+  background-color: var(--color-sub);
+  height: 200px;
+  width: 2px;
+  position: absolute;
+  left: 170px;
+  top: -30%;
+}
+
+
+#content .vision ul li span{
+    font-size: 5rem;
+}
+
+/* value 영역 */
+#content .value{
+    width: 1440px;
+    margin: 0 auto;
+    padding: 150px 0;
+    display: flex;
+    gap: 200px;
+    margin-bottom: 80px;
+    position: relative;
+}
+#content .value::before{
+    content: '';
+    display: block;
+    width: 1400px;
+    height: 1px;
+    background-color: #ccc;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+}
+
+#content .value::after{
+    content: '';
+    display: block;
+    width: 1400px;
+    height: 1px;
+    background-color: #ccc;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+#content .value .sub_tit{
+    display: flex;
+    flex-direction: column;
+}
+#content .value strong{
+    color: var(--color-main);
+    font-weight: 700;
+    font-size: 2rem;
+}
+#content .value h3{
+    color: var(--color-font);
+    font-weight: 700;
+    font-size: 2.5rem;
+}
+#content .value h3::after{
+    content: 'VALUE';
+    display: block;
+    font-size: 5rem;
+    color: rgba(224, 7, 24, 0.1);
+    position: absolute;
+    top: 100px;
+    left: 0;
+}
+
+#content .value ul{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+#content .value ul li{
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 70px;
+    position: relative;
+}
+#content .value ul li:not(:last-child)::after{
+    content: '';
+    display: block;
+    width: 1000px;
+    height: 1px;
+    background-color: var(--color-sub);
+    position: absolute;
+    top: 90px;
+}
+
+#content .value ul li .material-symbols-outlined{
+    font-size: 3rem;
+    color: var(--color-font);
+}
+#content .value ul li div{
+    display: flex;
+    flex-direction: column;
+}
+#content .value ul li div span{
+    color: var(--color-main);
+}
+#content .value ul li div strong{
+    color: var(--color-font);
+}
+#content .value ul li p{
+    font-size: 1.25rem;
+}

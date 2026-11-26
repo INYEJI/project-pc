@@ -1,0 +1,159 @@
+@charset "UTF-8";
+/* 브랜드영상 영역 */
+#content .content_area{
+    width: 1920px;
+    margin: 0 auto;
+}
+#content .content_area  > p{
+    color: var(--color-font);
+    font-weight: 500;
+    font-size: 1.8rem;
+    white-space: pre-line;
+    margin-bottom: 100px;
+    text-align: center;
+}
+
+/* 미디어 메뉴 탭 */
+.media_tab{
+    width: 1440px;
+    margin: 0 auto;
+}
+.media_tab ul{
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    border-bottom: 2px solid #ccc;
+    margin-bottom: 75px;
+}
+.media_tab ul li a{
+    display: block;
+    text-align: center;
+    font-size: 1.3rem;
+    padding-bottom: 15px;
+    border-bottom: 3px solid transparent;
+    transition: .3s;
+}
+.media_tab ul li a:hover,
+.media_tab ul li a:focus,
+.media_tab ul li a.active{
+    color: var(--color-main);
+    border-bottom-color: var(--color-main);
+    transform: translateY(3px);
+}
+/* 메인영상 */
+.main_media{
+    width: 100%;
+    padding: 150px 0;
+    margin: 0 auto;
+    background-color: var(--color-sub);
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+.main_text strong{
+    display: block;
+    font-size: 1.2rem;
+    color: var(--color-main);
+    border: 1px solid var(--color-font);
+    width: 100px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+.main_text span{
+    display: block;
+    width: 650px;
+    font-size: 2rem;
+    margin-bottom: 10px;
+    font-weight: 500;
+    color: var(--color-font);
+}
+.main_text p{
+    width: 650px;
+    font-size: 1.35rem;
+    text-align: justify;
+    margin-bottom: 100px;
+}
+.main_text a{
+    display: block;
+    font-size: 1.2rem;
+    color: #fff;
+    background: var(--color-font);
+    width: 200px;
+    text-align: center;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+/* 다른 영상 */
+.others{
+    width: 1440px;
+    padding: 150px 0;
+    margin: 0 auto;
+}
+.others strong{
+    display: block;
+    font-size: 1.8rem;
+    color: var(--color-font);
+    padding: 0 0 10px 0;
+    border-bottom: 1px solid #ccc;
+    margin-bottom: 30px;
+}
+.others ul{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 40px;
+}
+.others ul li{
+    width: 33.333%;
+    display: flex;
+    flex-direction: column;
+}
+.others img{
+    margin-bottom: 30px;
+}
+.others dl dt{
+    font-size: 1.25rem ;
+    font-weight: 600;
+    color: var(--color-font);
+    margin-bottom: 10px;
+}
+
+/* 비디오 모달 */
+.video_modal {
+    display: none;
+    position: fixed;
+    left: 0;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, .8);
+}
+.modal_box {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 900px;
+    transform: translate(-50%, -50%);
+}
+.video_area {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+}
+.video_area iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+.modal_close {
+    position: absolute;
+    right: 0;
+    top: -50px;
+    border: 0;
+    background: none;
+    color: #fff;
+    font-size: 3rem;
+    cursor: pointer;
+}

@@ -1,0 +1,184 @@
+@charset "UTF-8";
+/* 공시정보의 본문 영역 */
+/*슬로건*/
+#content .content_area p{
+    text-align: center;
+    font-size: 1.8rem;
+    font-weight: 500;
+    margin-bottom: 150px;
+    color: var(--color-font);
+}
+/*표*/
+#content .content_area .disclosure{
+    width: 1440px;
+    margin: 0 auto;
+}
+.disclosure .dis_intro{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+.disclosure .dis_intro strong{
+    font-size: 1.5rem;
+    color: var(--color-point);
+}
+.disclosure .dis_intro ul{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+.disclosure .dis_intro li a{
+    border: 1px solid #ccc;
+    font-size: 1.15rem;
+    text-align: center;
+    padding: 10px;
+}
+.disclosure .dis_intro li:hover a,
+.disclosure .dis_intro li a.active{
+    border: none;
+    background: var(--color-point);
+    color: #fff;
+}
+
+/* 표 내용 */
+.disclosure .dis_table{
+    width: 100%;
+    border-collapse:collapse;
+    table-layout:fixed;
+}
+/* 표 제목 */
+.disclosure .dis_table thead th{
+  padding:17px 20px;
+  background:var(--color-point);
+  color:#fff;
+  font-size:1.2rem;
+  font-weight:500;
+  text-align:center;
+}
+.disclosure .dis_table thead th + th{
+    border-left:1px solid rgba(255,255,255,.18);
+}
+/* 표 내용 */
+.disclosure .dis_table tbody tr{
+    border-bottom:1px solid ;
+}
+.disclosure .dis_table tbody tr:nth-child(odd){
+    background:var(--color-back1);
+}
+.disclosure .dis_table tbody tr:last-child{ 
+    border-bottom:2px solid var(--color-point);
+}
+/* 표 내용(글씨) */
+.disclosure .dis_table tbody td{
+  padding:19px 20px;
+  font-size:1rem;
+  font-weight:400;
+  text-align:center;
+  vertical-align:middle;
+}
+.disclosure .dis_table td.date{
+    font-variant-numeric:tabular-nums;
+    color:#5d5754;}
+
+
+/* 페이지네이션 */
+.pagination{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  margin-top:50px;
+  margin-bottom: 70px;
+}
+.pagination .page_btn{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  width:40px;
+  height:40px;
+  padding:0 10px;
+  border:1px solid #ccc;
+  background:#fff;
+  font-size:1.2rem;
+  font-weight:400;
+  color:#5d5754;
+  line-height:1;
+  cursor:pointer;
+  transition:border-color .15s,color .15s,background .15s;
+}
+.pagination .page_btn:hover,
+.pagination .page_btn:focus-visible{
+  border-color:var(--color-point);
+  color:var(--color-point);
+}
+.pagination .page_btn.active,
+.pagination .page_btn.active:hover{
+  background:var(--color-point);
+  border-color:var(--color-point);
+  color:#fff;
+  font-weight:700;
+  cursor:default;
+}
+.pagination .page_btn:disabled{
+  border-color:#eee8e1;
+  color:#cfc8bf;
+  cursor:default;
+}
+
+/* 표 아웃트로 */
+.disclosure .dis_outro ul{
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    
+}
+.disclosure .dis_outro ul li{
+    display: flex;
+    width: 33.3333%;
+    flex-direction: column;
+    gap: 30px;
+    border: 1px solid #ccc;
+    padding:  10px 20px;
+    margin-bottom: 30px;
+    background: #f8f8f8;
+}
+.disclosure .dis_outro ul li span:last-child{
+    font-weight: 300;
+}
+.disclosure .dis_outro ul a{
+    color: var(--color-point);
+    font-weight: 400;
+}
+#content .content_area .disclosure .dis_outro > p{
+    font-size: 1rem;
+    font-weight: 300;
+    margin-bottom: 150px;
+    color: #333;
+    white-space: pre-line;
+    text-align: left;
+}
+
+/*표 구분*/
+.badge {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 20px;
+}
+
+.badge_regular {
+    background: #eee;
+}
+
+.badge_major {
+    background: #ddd;
+}
+
+.badge_krx {
+    background: #ccc;
+}
+
+.badge_etc {
+    background: #eee;
+    color: #555;
+}

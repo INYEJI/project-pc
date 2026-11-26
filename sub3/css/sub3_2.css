@@ -1,0 +1,144 @@
+@charset "UTF-8";
+/* skincare 본문영역 */
+#content .content_area > p{
+    text-align: center;
+    font-size: 1.8rem;
+    color: var(--color-font);
+    font-weight: 500;
+    margin-bottom: 150px;
+    padding-top: 200px;
+}
+#content .content_area img{
+    width: 1000px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    margin-bottom: 150px;
+}
+
+#content .content_area ul{
+    width: 1200px;
+    margin: 0 auto;
+    padding: 100px 100px;
+    background-color: var(--color-back2);
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 70px;
+    margin-bottom: 200px;
+}
+#content .content_area ul li{
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    background-color: #fff;
+    padding: 88px 30px 34px;
+    border-top: 3px solid var(--color-point);
+    position: relative;
+    box-shadow: 1px 1px 10px rgba(0, 0, 0, .3);
+}
+#content .content_area ul li span{
+    position: absolute;
+    font-size: 3rem;
+    color: var(--color-main);
+    font-weight: 700;
+    opacity: .1;
+    right: 40px;
+    top: 10px;
+}
+#content .content_area ul li div{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+#content .content_area ul li strong{
+    display: block;
+    margin-bottom: 10px;
+    font-size: 1.5rem;
+    color: var(--color-font);
+    font-weight: 700;
+}
+#content .content_area ul li p{
+    font-size: 1.2rem;
+    text-align: justify;
+    margin: 0;
+}
+
+
+
+
+
+
+
+#content .content_area ul li::before {
+    content: '';
+    position: absolute;
+    display: block;
+    top: 30px;
+    left: 30px;
+    width: 50px;
+    height: 50px;
+}
+#content .content_area ul li:nth-child(1)::before {
+    background:
+        linear-gradient(var(--color-point), var(--color-point)) 0 4px / 40px 3px no-repeat,
+        linear-gradient(rgba(28,61,94,.6), rgba(28,61,94,.6)) 0 12px / 28px 3px no-repeat,
+        linear-gradient(rgba(28,61,94,.35), rgba(28,61,94,.35)) 0 20px / 40px 3px no-repeat,
+        linear-gradient(rgba(28,61,94,.2), rgba(28,61,94,.2)) 0 28px / 20px 3px no-repeat;
+}
+#content .content_area ul li:nth-child(2)::before {
+    width: 36px; height: 36px; transform: rotate(45deg);
+    background:
+        linear-gradient(var(--color-point) 0 0) center/10px 36px no-repeat,
+        linear-gradient(var(--color-point) 0 0) center/36px 10px no-repeat;
+}
+#content .content_area ul li:nth-child(3)::before {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+
+    background: radial-gradient(
+        circle,
+        var(--color-point) 0 5px,     /* 가운데 채워진 원 */
+        transparent 5px 9px,          /* 빈 공간 */
+        var(--color-point) 9px 10px,  /* 두 번째 원의 선 */
+        transparent 10px 15px,        /* 빈 공간 */
+        var(--color-point) 15px 16px, /* 세 번째 원의 선 */
+        transparent 16px
+    );
+}
+#content .content_area ul li:nth-child(4)::before,
+#content .content_area ul li:nth-child(4)::after{
+    content: "";
+    position: absolute;
+
+    width: 28px;
+    height: 32px;
+
+    background-color: var(--color-point);
+
+    clip-path: polygon(
+        50% 0,
+        100% 25%,
+        100% 75%,
+        50% 100%,
+        0 75%,
+        0 25%
+    );
+}
+#content .content_area ul li:nth-child(4)::after { 
+    left: 72px;
+    top: 25px; 
+    opacity: .25; 
+}
+
+#content .content_area ul li:nth-child(5)::before {
+  width: 34px; height: 34px; background: var(--color-point);
+  border-radius: 6px 6px 6px 50%; transform: rotate(-45deg);
+}
+
+#content .content_area ul li:nth-child(6)::before {
+  width: 38px; height: 38px;
+  background:
+    repeating-linear-gradient(90deg, var(--color-point) 0 2px, transparent 2px 9px),
+    repeating-linear-gradient(0deg,  var(--color-point) 0 2px, transparent 2px 9px);
+}

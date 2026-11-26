@@ -1,0 +1,229 @@
+@charset "UTF-8";
+
+/* 오시는 길 본문영역 */
+#content .content_area h3{
+    text-align: center;
+    font-size: 2.5rem;
+    color: var(--color-font);
+}
+#content .content_area > ul{
+    width: 100%;
+    height: 100%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    margin-bottom: 50px;
+}
+#content .content_area > ul li{
+    transition: all .4s ease-out;
+}
+#content .content_area .tabs li a{
+    width: 200px;
+    text-align: center;
+    background-color: #f1f1f1;
+    padding: 15px;
+    border-radius: 20px;
+    font-size: 1.3rem;
+}
+#content .content_area .tabs li .active{
+    background: var(--color-main);
+    color: #f1f1f1;
+}
+
+#content #map1{
+    width: 1000px;
+    height: 600px;
+    margin: 0 auto;
+    margin-bottom: 40px;
+    border: 1px solid #999;
+}
+
+#content .content_area .daejeon_info{
+    width: 1000px;
+    margin: 0 auto;
+    text-align: left;
+    margin-bottom: 200px;
+}
+#content .content_area .daejeon_info dl dt{
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--color-font);
+    margin-bottom: 20px;
+}
+#content .content_area .daejeon_info dl dd{
+    font-size: 1.4rem;
+    margin-bottom: 10px;  
+}
+#content .content_area .daejeon_info address{
+    display: flex;
+    flex-direction: row;
+    gap: 80px;
+    font-size: 1.2rem; 
+}
+#content .content_area p{
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--color-font);
+    text-align: left;
+    width: 1000px;
+    margin: 0 auto;
+    text-align: left;
+    position: relative;
+    margin-bottom: 50px;
+}
+#content .content_area p::after{
+    content: "";
+    display: block;
+    background-color: #ccc;
+    height: 1px;
+    width: 1000px;
+    position: absolute;
+    bottom : -10px;
+    left: 0;
+}
+
+#content .content_area .daejeon .map{
+    width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 100px;
+    margin-bottom: 150px;
+}
+
+#content .content_area .daejeon .map li{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 5px;
+}
+#content .content_area .daejeon .map li > div{
+    width: 200px;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-right: 70px;
+    background-color: var(--color-main);
+    border-radius: 50%;
+}
+
+#content .content_area .daejeon .map li > div span{
+    font-size: 4rem;
+    color: #f8f8f8;
+}
+#content .content_area .daejeon .map li > div strong{
+    font-size: 1.3rem;
+    color: #f8f8f8;
+}
+#content .content_area .daejeon .map ul{
+    font-size: 1.3rem;
+}
+
+#content .content_area .daejeon .map ul li span{
+    background-color: var(--color-point);
+    color: #ffffff;
+    border-radius: 20px;
+    padding: 5px 12px;
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+#content #map2{
+    width: 1000px;
+    height: 600px;
+    margin: 0 auto;
+    margin-bottom: 40px;
+    border: 1px solid #999;
+}
+
+#content .content_area .seoul_info {
+    width: 1000px;
+    margin: 0 auto;
+    text-align: left;
+    margin-bottom: 200px;
+}
+#content .content_area .seoul_info dl dt{
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--color-font);
+    margin-bottom: 20px;
+}
+#content .content_area .seoul_info dl dd{
+    font-size: 1.4rem; 
+    margin-bottom: 10px;   
+}
+#content .content_area .seoul_info address{
+    display: flex;
+    flex-direction: row;
+    gap: 80px;
+    font-size: 1.2rem; 
+}
+#content .content_area p{
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--color-font);
+    text-align: left;
+    width: 1000px;
+    margin: 0 auto;
+    text-align: left;
+    position: relative;
+    margin-bottom: 50px;
+}
+#content .content_area p::after{
+    content: "";
+    display: block;
+    background-color: #ccc;
+    height: 1px;
+    width: 1000px;
+    position: absolute;
+    bottom : -10px;
+    left: 0;
+}
+#content .content_area .seoul .map{
+    width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 100px;
+    margin-bottom: 150px;
+}
+
+#content .content_area .seoul .map{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 50px;
+}
+#content .content_area .seoul .map div{
+    width: 200px;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-right: 50px;
+    background-color: var(--color-main);
+    border-radius: 50%;
+}
+
+#content .content_area .seoul .map div span{
+    font-size: 4rem;
+    color: #f8f8f8;
+}
+#content .content_area .seoul .map div strong{
+    font-size: 1.3rem;
+    color: #f8f8f8;
+}
+#content .content_area .seoul .map ul{
+    font-size: 1.3rem;
+    list-style: disc;
+}

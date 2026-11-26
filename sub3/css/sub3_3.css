@@ -1,0 +1,107 @@
+@charset "UTF-8";
+/* 연구성과 본문영역 */
+#content .content_area > p{
+    text-align: center;
+    font-size: 1.8rem;
+    color: var(--color-font);
+    font-weight: 500;
+    margin-bottom: 200px;
+}
+
+#content .content_area .result{
+    width: 1920px;
+    padding: 150px 0;
+    margin: 0 auto;
+    background-color: var(--color-back2);
+}
+#content .content_area .result > ul{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 80px;
+}
+#content .content_area .result > ul li{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    width: 350px;
+    height: 350px;
+    border: 1px solid #fff;
+    background-color: #F7F9FF;
+}
+#content .content_area .result > ul .svg-inline--fa{
+    font-size: 2.5rem;
+    font-weight: 600;
+    color: var(--color-font);
+}
+#content .content_area .result > ul strong{
+    font-size: 4rem;
+    font-weight: 800;
+    color: var(--color-point);
+}
+#content .content_area .result > ul span{
+    font-size: 1.7rem;
+}
+
+/* 최신연구성과 */
+#content .content_area .recent{
+    width: 1440px;
+    padding: 150px 0;
+    margin: 0 auto;
+    margin-bottom: 100px;
+}
+#content .content_area .recent h3{
+    font-size: 1.8rem;
+    color: var(--color-font);
+    font-weight: 700;
+    margin-bottom: 50px;
+}
+#content .content_area .recent ul{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 40px;
+}
+#content .content_area .recent>ul li{
+    background-color: #f8f8f8;
+    border: 1px solid #C2C6D3;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px;
+}
+#content .content_area .recent > ul > li > div{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+#content .content_area .recent > ul > li > div > strong {
+    background-color: var(--color-main);
+    color: #fff;
+    padding: 5px;
+    font-weight: 300;
+}
+#content .content_area .recent > ul > li dl{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+#content .content_area .recent dt{
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: #333;
+}
+#content .content_area .recent dd{
+    text-align: justify;
+}
+
+#content .content_area .recent a{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    color: var(--color-point);
+    margin-top: auto;
+    border-top: 1px solid #C2C6D3;
+}

@@ -1,0 +1,356 @@
+@charset "UTF-8";
+/* 채용안내 영역 */
+/*슬로건*/
+#content .content_area .intro p:nth-of-type(1){
+    text-align: center;
+    font-size: 1.8rem;
+    color: var(--color-font);
+    font-weight: 500;
+    margin-top: 100px;
+    margin-bottom: 100px;
+    position: relative;
+}
+#content .content_area  .intro p:nth-of-type(1)::before{
+    position: absolute;
+    content: '“';
+    font-weight: 900;
+    display: block;
+    font-size:3rem;
+    color: rgba(200,16,46,0.35);
+    left: 50%;
+    top: -100px;
+    transform: translateX(-50%);
+}
+#content .content_area .intro > p:nth-of-type(2){
+    text-align: center;
+    font-size: 1.5rem;
+    color: var(--color-font);
+    font-weight: 400;
+    margin-bottom: 200px;
+    position: relative;
+}
+#content .content_area > .intro{
+    position: relative;
+}
+#content .content_area > .intro::before{
+    position: absolute;
+    display: block;
+    content: '';
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 1px solid rgba(200,16,46,0.16);
+    left: 400px;
+    top: 200px;
+}
+#content .content_area > .intro::after{
+    position: absolute;
+    display: block;
+    content: '';
+    width: 260px;
+    height: 260px;
+    border-radius: 50%;
+    background: radial-gradient(circle,rgba(200, 16, 46, 0.16) 0%,rgba(200, 16, 46, 0.07) 100%);
+    right: 350px;
+    top: -150px;
+}
+#content .content_area > .intro p:nth-of-type(2)::after{
+    position: absolute;
+    display: block;
+    content: '';
+    width: 210px;
+    height: 210px;
+    border-radius: 50%;
+    background: radial-gradient(circle,rgba(200, 16, 46, 0.13) 0%,rgba(200, 16, 46, 0.05) 100%);
+    right: 250px;
+    top: -300px;
+}
+#content .content_area .intro ul{
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    bottom: -100px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+#content .content_area .intro ul li{
+    border: 1px solid #ccc;
+    background: #f9f8f8;
+    border-radius: 25px;
+    padding: 10px;
+}
+#content .content_area .intro ul li:hover{
+    border: 1px solid #e00719d8;
+    background: rgba(194, 27, 27, 0.121);
+    color: var(--color-main);
+    transform: scale(1.03);
+}
+
+/* 채용프로세스 안내 */
+#content .content_area .process{
+    width: 1440px;
+    padding: 50px 0;
+    margin: 0 auto;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    box-shadow: 1px 1px 10px 1px rgba(0, 0, 0, .2);
+    margin-bottom: 100px;
+}
+#content .content_area .process h3{
+    padding: 0 50px;
+    font-size: 2rem;
+    color: var(--color-font);
+    position: relative;
+    margin-bottom: 50px;
+}
+#content .content_area .process h3::after{
+    display: block;
+    content: '';
+    height: 1px;
+    width: 1350px;
+    background-color: #ccc;
+    position: absolute;
+    bottom: -15px;
+    left: 50px;
+}
+#content .content_area .process ol{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 50px;
+}
+#content .content_area .process ol li .modal_open{
+    border: 0;
+    padding: 0;
+    background: none;
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+
+    width: 230px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    padding: 30px;
+
+    transition: all .3s ease;
+}
+#content .content_area .process ol li .modal_open:hover{
+    border-color: var(--color-main);
+    transform: translateY(-4px);                          
+    box-shadow: 0 14px 28px -18px rgba(200,16,46,.45);
+}
+#content .content_area .process ol li .modal_open .svg-inline--fa{
+    color: #fff;
+    background-color: var(--color-main);
+    font-size: 3rem;
+    padding: 20px;
+    border-radius: 50%;
+}
+#content .content_area .process ol li .modal_open span{
+    font-size: 1.2rem;
+    color: var(--color-main);
+}
+#content .content_area .process ol li .modal_open strong{
+    font-size: 1.4rem;
+}
+
+#content .content_area .process .modal{
+    display: none;
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    left: 0;
+    top: 0;
+    background: rgba(0, 0, 0, 0.6);
+    z-index: 1000;
+}
+#content .content_area .process .modal.active {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#content .content_area .process .modal .modal_content{
+    width: 500px;
+    height: 600px;
+    background: #fff ;
+    border-radius: 30px;
+    box-sizing: border-box;
+    position: relative;
+    border: 1px solid #ccc;
+}
+.modal_content .step{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    padding: 40px;
+}
+.modal_content .step > .svg-inline--fa{
+    display: block;
+    color: #fff;
+    background-color: var(--color-main);
+    font-size: 6rem;
+    padding: 20px;
+    border-radius: 50%;
+}
+.modal_content .step > span{
+    display: block;
+    font-size: 1.7rem;
+    color: var(--color-main);
+}
+.modal_content .step > strong{
+    display: block;
+    font-size: 1.5rem;
+}
+.modal_content .step > p{
+    font-size: 1.2rem;
+    text-align: center;
+    margin-top: 0;
+}
+.modal_content .modal_close {
+    position: absolute;
+    right: 20px;
+    top: 20px;
+
+    border: 0;
+    background: none;
+
+    font-size: 2rem;
+    cursor: pointer;
+}
+body.modal_opened {
+    overflow: hidden;
+}
+.process > p{
+    margin-top: 40px;
+    margin-left: 40px;
+}
+
+
+/* 지원 안내 */
+#content .content_area .apply_info{
+    width: 1440px;
+    padding: 50px 0px;
+    margin: 0 auto;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    box-shadow: 1px 1px 10px 1px rgba(0, 0, 0, .2);
+    margin-bottom: 100px;
+}
+#content .content_area .apply_info h3{
+    padding: 0 50px;
+    font-size: 2rem;
+    color: var(--color-font);
+    position: relative;
+    margin-bottom: 50px;
+}
+#content .content_area .apply_info h3::after{
+    display: block;
+    content: '';
+    height: 1px;
+    width: 1350px;
+    background-color: #ccc;
+    position: absolute;
+    bottom: -15px;
+    left: 50px;
+}
+#content .content_area .apply_info>ul{
+    display: flex;
+    flex-direction: column;
+    padding: 0 50px;
+    gap: 60px;
+}
+#content .content_area .apply_info>ul li{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 100px;
+}
+
+#content .content_area .apply_info>ul li strong,
+#content .content_area .apply_info>ul li .svg-inline--fa{
+    font-size: 1.5rem;
+    color: var(--color-main);
+}
+#content .content_area .apply_info>ul li ul{
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+}
+#content .content_area .apply_info>ul li ul li{
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    align-items: baseline;
+    font-size: 1.3rem;
+    color: var(--color-font);
+}
+#content .content_area .apply_info>ul li ul li span{
+    font-size: 1rem;
+    color: #333;
+}
+#content .content_area .apply_info>ul li p,
+#content .content_area .apply_info>ul li a{
+    display: inline;
+    font-size: 1.3rem;
+    color: var(--color-font);
+}
+
+
+/* 지원하기 */
+#content .content_area .apply{
+    width: 1440px;
+    margin: 0 auto;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    margin-bottom: 200px;
+    background-color: var(--color-font);
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    height: 250px;
+    position: relative;
+}
+
+#content .content_area .apply > div:nth-of-type(1){
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+}
+#content .content_area .apply > div:nth-of-type(1) span{
+    font-size: 1.2rem;
+    color: #fff;
+}
+#content .content_area .apply div:nth-of-type(1) p{
+    margin: 0;
+    font-size: 2rem;
+    color: #fff;
+}
+#content .content_area .apply div:nth-of-type(2){
+    width: 350px;
+    border-radius: 75px;
+    background-color: var(--color-main);
+    display: block;
+    transition: all .2s ease;
+}
+#content .content_area .apply div:nth-of-type(2):hover{
+    background: #e01234;           
+    transform: translateY(-2px);
+    box-shadow: 0 14px 28px -10px rgba(200,16,46,.85);
+}
+#content .content_area .apply div:nth-of-type(2) a{
+    color: #fff;
+    font-size: 1.5rem;
+    padding: 20px;
+    text-align: center;
+}

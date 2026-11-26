@@ -1,0 +1,186 @@
+@charset "UTF-8";
+/* 연혁 본문 내용 */
+/*슬로건*/
+#content .content_area > p{
+    font-size: 1.8rem;
+    text-align: center;
+    font-weight: 500;
+    color: var(--color-font);
+    margin-bottom: 150px;
+}
+/*기업정체성*/
+#content .content_area .ci_info{
+    width: 1920px;
+    margin: 0 auto;
+    padding: 150px 0;
+    background-color: var(--color-font);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 100px;
+}
+#content .content_area .ci_info strong{
+    font-size: 3rem;
+    margin-top: -100px;
+    margin-bottom: 100px;
+}
+#content .content_area .ci_info img{
+    display: block;
+    width: 800px;
+    height: auto;
+}
+/* 기업심볼마크 */
+#content .content_area .symbol{
+    width: 1440px;
+    margin: 0 auto;
+    padding: 150px 0;
+    text-align: center;    
+}
+#content .content_area .symbol strong{
+    color: var(--color-main);
+    font-size: 1.5rem;
+    font-weight: 400;
+}
+#content .content_area .symbol h3{
+    color: var(--color-font);
+    font-size: 2.5rem;
+    margin-bottom: 150px;
+}
+/*영역 1*/
+#content .content_area .symbol .symbolmark > div{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    margin-bottom: 100px;
+}
+#content .content_area .symbol .symbolmark > div .symbol_info{
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+#content .content_area .symbol .symbolmark > div .symbol_info img{
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+}
+#content .content_area .symbol .symbolmark > div .symbol_info p{
+    font-size: 1.2rem;
+    color: var(--color-font);
+}
+#content .content_area .symbol .symbolmark .ci_logo{
+    width: 350px;
+    height: 350px;
+}
+#content .content_area .symbol .symbolmark span{
+    font-size: 5rem;
+}
+#content .content_area .symbol .symbolmark > p {
+    word-break: keep-all;
+    line-height: 1.7;
+    font-size: 1.5rem;
+    color: var(--color-font);
+    margin-bottom: 170px;
+}
+/*영역2*/
+#content .content_area .keyword{
+    width: 1920px;
+    margin-left: -240px;
+    padding: 150px 0;
+    background-color: var(--color-back1) ;
+    margin-bottom: 100px;
+}
+#content .content_area .keyword ul{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+#content .content_area .keyword ul li{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border: 1px solid #ccc;
+    background-color: var(--color-back2);
+    width: 350px;
+    height: 250px;
+}
+#content .content_area .keyword dt{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+#content .content_area .keyword dt > .svg-inline--fa{
+    font-size: 4rem;
+    font-weight: 600;
+    color: var(--color-font);
+}
+#content .content_area .keyword dt > span{
+    font-size: 1.7rem;
+    font-weight: 600;
+    color: var(--color-main);
+    margin-bottom: 20px;
+}
+#content .content_area .keyword dd{
+    font-size: 1.2rem;
+    color: var(--color-font);
+}
+/*영역3*/
+#content .content_area .maltesecross{
+    width: 1440px;
+    margin: 0 auto;
+    padding: 150px 0;
+}
+#content .content_area .maltesecross > div{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 250px;
+    margin-bottom: 130px;
+}
+#content .content_area .maltesecross div > img{
+    width: 400px;
+    height: 400px;
+}
+#content .content_area .maltesecross .maltesecross_info{
+    width: 500px;
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+#content .content_area .maltesecross .maltesecross_info strong{
+    display: block;
+    text-align: left;
+    margin-bottom: 20px ;
+    font-weight: 600;
+    font-size: 1.5rem;
+}
+#content .content_area .maltesecross .maltesecross_info p{
+    font-size: 1.3rem;
+    text-align: justify;
+    word-break: keep-all;
+}
+#content .content_area .maltesecross ul{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 50px;
+}
+#content .content_area .maltesecross ul li{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+#content .content_area .maltesecross ul li img{
+    width: 200px;
+    height: 200px;
+}
+#content .content_area .maltesecross ul li span{
+    font-size: 1.1rem;
+    color: var(--color-font);
+}

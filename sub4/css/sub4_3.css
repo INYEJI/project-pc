@@ -1,0 +1,144 @@
+@charset "UTF-8";
+/* 재무정보의 본문 영역 */
+/*슬로건*/
+#content .content_area p{
+    text-align: center;
+    font-size: 1.8rem;
+    font-weight: 500;
+    margin-bottom: 150px;
+    color: var(--color-font);
+}
+/* 탭 */
+#content .content_area .tab{
+    width: 1440px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    gap: 40px;
+    border-bottom: 1px solid #ccc;
+}
+#content .content_area .tab li a{
+    font-size: 1.3rem;
+    color: var(--color-font);
+    padding-bottom: 20px;
+}
+#content .content_area .tab a:hover,
+#content .content_area .tab a.active{
+    border-bottom: 2px solid red;
+}
+#content .content_area .tab li:hover a,
+#content .content_area .tab li a.active{
+    color: var(--color-main);
+}
+
+
+/* 차트/표 내용 */
+#content .content_area .financial_content{
+    width: 1440px;
+    margin: 0 auto;
+    padding: 100px 0 50px 0;
+}
+#content .content_area .financial_content .chart{
+    position: relative;
+    width: 1440px;
+    height: 800px;
+    margin: 0 auto;
+    background-color: #F5F2F0 ;
+    box-sizing: border-box;
+    padding: 30px;
+    margin-bottom: 150px;
+}
+
+/* 표 intro */
+#content .content_area .financial_table{
+    width: 100%;
+    margin: 0 auto;
+}
+#content .content_area .financial_table .table_intro{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+#content .content_area .financial_table .table_intro strong{
+    font-size: 1.4rem;
+    color: var(--color-point);
+}
+/* 표 전체 */
+.financial_table .bal_table{
+    width: 100%;
+    border-collapse:collapse;
+    table-layout:fixed;
+    margin-bottom: 30px;
+}
+/* 표 제목 */
+.financial_table .bal_table thead th{
+  padding:17px 20px;
+  background:var(--color-point);
+  color:#fff;
+  font-size:1.1rem;
+  font-weight:500;
+}
+.financial_table .bal_table thead th:first-child{
+    text-align: left;
+}
+.financial_table .bal_table thead th:not(:first-child){
+    text-align: end;
+}
+.financial_table .bal_table thead th + th{
+    border-left:1px solid rgba(255,255,255,.18);
+}
+
+/* 표 내용 */
+.financial_table .bal_table tbody tr{
+    border-bottom:1px solid ;
+}
+.financial_table .bal_table tbody .total{
+    background:var(--color-back1);
+}
+.financial_table .bal_table tbody .total th{
+    text-align: left;
+    padding-left: 20px;
+}
+.financial_table .bal_table tbody th{
+    text-align: left;
+    padding-left: 50px;
+}
+.financial_table .bal_table tbody tr:last-child{ 
+    border-bottom:2px solid var(--color-point);
+}
+/* 표 내용(글씨) */
+.financial_table .bal_table tbody td{
+  padding:19px 20px;
+  font-size:1rem;
+  font-weight:400;
+  text-align:right;
+  vertical-align:middle;
+}
+.financial_table .bal_table tbody .detail th{
+    font-weight: 400;
+}
+/* 마지막부분 */
+#content .content_area .financial_content .table_outro{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 150px;
+}
+#content .content_area .financial_content .table_outro p{
+    font-size: 1rem;
+    text-align: left;
+    color: #666;
+    margin-bottom: 0px;
+}
+#content .content_area .financial_content .financial_table a{
+    color: #fff;
+    background: var(--color-main);
+    padding: 20px;
+}
+#content .content_area .financial_content .financial_table a:hover{
+    background:var(--color-point);
+}

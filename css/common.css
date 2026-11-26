@@ -1,0 +1,678 @@
+@charset "UTF-8";
+/* 전체페이지공통 css */
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100..900&display=swap");
+/* font-family: "Noto Sans KR", sans-serif; */
+
+:root {
+  --color-main: #e00718;
+  --color-point: #1b3a6b;
+  --color-sub: #efe6da;
+  --color-back1: #f5f2f0;
+  --color-back2: #e7ebf2;
+  --color-font: #1a1718;
+
+  --font-h2-size: 4.5rem;
+  --font-h3-size: 3.75rem;
+  --font-h4-size: 2.5rem;
+  --font-h5-size: 2rem;
+  --font-h6-size: 1.5rem;
+
+  --box-shadow1: 1px 1px 10px 1px rgba(0, 0, 0, 0.3);
+  --box-shadow2: 2px 2px 10px 2px rgba(0, 0, 0, 0.4);
+}
+
+.material-symbols-outlined {
+  font-variation-settings:
+    "FILL" 0,
+    "wght" 400,
+    "GRAD" 0,
+    "opsz" 24;
+}
+
+/* reset */
+* {
+  margin: 0;
+  padding: 0;
+}
+html {
+  font-size: 16px;
+}
+body {
+  font-family: "Noto Sans KR", sans-serif;
+  color: #666;
+}
+a {
+  color: #666;
+  text-decoration: none;
+  display: block;
+}
+ol,
+ul {
+  list-style: none;
+}
+table {
+  border-collapse: collapse;
+}
+address {
+  font-style: normal;
+}
+img {
+  border: 0;
+  vertical-align: top;
+}
+.hidden {
+  position: absolute;
+  left: -10000%;
+  top: 0;
+  width: 1px;
+  height: 1px;
+  display: block;
+  overflow: hidden;
+  color: #fff;
+}
+
+#skipNav {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 100%;
+  overflow: hidden;
+  z-index: 110;
+}
+#skipNav a {
+  height: 1px;
+  margin-bottom: -1px;
+  overflow: hidden;
+  text-align: center;
+  color: #fff;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+#skipNav a:focus {
+  height: auto;
+  padding: 15px 0;
+  background-color: var(--color-main);
+}
+#wrap {
+  width: 100%;
+  overflow: hidden;
+}
+button{
+  padding: 0;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+/* 공통 헤더 영역 */
+#headerArea {
+  width: 100%;
+  position: fixed;
+  z-index: 100;
+  background-color: rgba(255, 255, 255, .8);
+  border-bottom: 1px solid #ccc;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+#headerArea .header_inner {
+  width: 1440px;
+  height: 89px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+#headerArea .logo a {
+  display: block;
+  width: 187px;
+  height: 28px;
+  background: url(../images/00_logo/headerlogo.png) no-repeat;
+  text-indent: -9999px;
+  overflow: hidden;
+}
+#headerArea #gnb {
+  width: 900px;
+}
+#headerArea #gnb .dropdownmenu{
+    width: 100%; 
+    display: flex;
+}
+#headerArea	#gnb .dropdownmenu .menu{
+    position:relative; 
+    width:16.666%; 
+}
+#headerArea #gnb .dropdownmenu li .depth1{
+    color: #333;
+    text-align: center; 
+    transition: all .5s; 
+    padding: 27px 0;
+    position: relative; 
+}
+#headerArea #gnb .dropdownmenu li .depth1::after{
+  content: '';
+  display: block;
+  position: absolute;
+  width: 60%;
+  height: 4px;
+  bottom: 10px;
+  left: 20%;
+  background: red;
+  transform: scaleX(0);
+  transition: all .3s ease-out;
+}
+#headerArea #gnb .dropdownmenu li .active::after{
+  transform: scaleX(1);
+}
+/* 2depth */
+#headerArea	#gnb .dropdownmenu li ul{
+    width:100%; 
+    height:250px;   
+    position:absolute;
+    top:81px;
+    left:0; display: none;
+    }
+#headerArea	#gnb ul.dropdownmenu ul li{ 
+    text-align:center; 
+    font-weight:bold;
+}
+#headerArea	#gnb ul.dropdownmenu ul li a{
+    padding:7px 0;  
+    color:#333; 
+    font-weight: 500;
+    transition: all .5s;
+}
+#headerArea	#gnb ul.dropdownmenu ul li a:hover{
+    color:#fff; 
+    background: var(--color-main); 
+    border-radius: 5px; 
+}
+#headerArea .top_menu {
+  display: flex;
+  gap: 10px;
+}
+#headerArea .top_menu li:hover a{
+  color: var(--color-main);
+  font-weight: 500;
+  transform: scale(1.05);
+}
+
+.search_dim {
+  position: fixed; 
+  inset: 0;
+  background: rgba(26,23,24,.42);
+  opacity: 0; 
+  visibility: hidden;
+  transition: opacity .35s ease, visibility .35s;
+  z-index: 999;
+  width: 1920px;
+}
+.search_dim.search_open{
+  opacity: 1; 
+  visibility: visible; 
+}
+/* 서치패널 영역 */
+.search_panel{
+  display: none;
+  position: fixed;
+  left: 0;
+  top: 0;
+  margin: 0 auto;
+  width: 1440px;
+  background: #fff;
+  z-index: 1000;
+  max-height: 100vh;        /* 화면 높이 넘지 않게 */
+  overflow-y: auto;         /* 넘치면 내부 스크롤 */
+  overscroll-behavior: contain; /* 끝까지 스크롤해도 뒤 페이지가 같이 스크롤되지 않음 */
+}
+.search_panel .search_top{
+  padding: 20px;
+  border-bottom: 1px solid #ccc;
+}
+.search_panel .search_top strong{
+  font-size: 1.5rem;
+  letter-spacing: 4px;
+  color: var(--color-point);
+  padding: 0 20px;
+}
+.search_panel .search_top span{
+  font-size: 1.5rem;
+  letter-spacing: 4px;
+}
+.search_panel .search_top .close_btn {
+    position: absolute;
+    right: 50px;
+    top: 25px;
+    border: 0;
+    background: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+.search_panel .search_inner{
+  width: 960px;
+  margin: 0 auto;
+  padding: 75px 0;
+  position: relative;
+}
+.search_panel .search_inner span{
+  display: block;
+  letter-spacing: 3px;
+  color: var(--color-main);
+}
+.search_panel .search_inner p{
+  padding: 50px 0;
+  font-weight: 400;
+  font-size: 2rem;
+  color: var(--color-font);
+}
+.search_panel .search_inner p strong{
+  display: block;
+  font-size: 2rem;
+  color: var(--color-point);
+}
+.search_panel .search_inner .search_tab{
+  display: flex;
+  gap: 30px;
+}
+.search_panel .search_inner .search_tab li a{
+  font-size: 1.15rem;
+  color: #666;
+}
+.search_panel .search_inner .search_tab li:hover a,
+.search_panel .search_inner .search_tab li .active{
+  color: var(--color-main);
+  border-bottom: 1px solid var(--color-main);
+}
+.search_panel .search_inner form{
+  padding: 20px 0 0 0;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 30px;
+  border-bottom: 2px solid #ccc;
+  margin-bottom: 50px;
+}
+.search_panel .search_inner form:focus-within{
+  border-bottom: 2px solid var(--color-point);
+}
+.search_panel .search_inner label{
+  font-size: 2rem;
+  color: var(--color-font);
+  font-weight: 500;
+}
+/* 2. input 기본 박스 제거 */
+.search_panel .search_inner input {
+  flex: 1;                   /* 남는 폭 전부 차지 */
+  min-width: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  padding: 0;
+  font-size: 1.5rem;
+  color: var(--color-font);
+  -webkit-appearance: none;
+  appearance: none;
+}
+.search__input::placeholder {
+   color: #a9a4a2; 
+   font-weight: 200; 
+}
+/* type="search"일 때 크롬 기본 X 버튼 숨김 (직접 만들 경우) */
+.search__input::-webkit-search-cancel-button {
+  display: none; 
+}
+.search_panel .search_inner .search_btn{
+  padding: 15px 30px;
+  background:var(--color-point);
+  color: #fff; 
+  font-size: 1.3rem; 
+  border-radius: 30px;
+  border: 0;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+.search_panel .search_inner .search_btn:hover{
+  background:var(--color-main);
+}
+.search_panel .search_inner .term{
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  gap: 50px;
+  margin-bottom: 50px;
+}
+.search_panel .search_inner .search_term .recent_term,
+.search_panel .search_inner .search_term .popularity_term,
+.search_panel .search_inner .term .suggest_term,
+.search_panel .search_inner .term .result_product{
+  width: 50%;
+}
+.search_panel .search_inner .search_term .recent_term{
+  position: relative;
+}
+.search_panel .search_inner .search_term .recent_term .recent_all_del{
+  position: absolute;
+  top: 0;
+  right: 0;
+}
+.search_panel .search_inner .search_term .recent_term .recent_all_del:hover{
+  color: var(--color-main);
+}
+.search_panel .search_inner .search_term .recent_term .recent {
+  display: flex;
+  flex-wrap: wrap;           /* 넘치면 다음 줄로 */
+  gap: 10px;
+}
+.search_panel .search_inner .search_term .recent_term .recent > li{
+  display: flex;
+  border: 1px solid #ccc;
+  border-radius: 999px;
+  padding: 10px 20px;
+  gap: 20px;
+}
+.search_panel .search_inner .search_term .recent_term .recent li button{
+  font-size: 1rem;
+}
+
+.search_panel .search_inner .search_term .popularity_term ul{
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 20px;
+}
+.search_panel .search_inner .search_term .popularity_term ul li{
+  border-bottom: 1px solid #ccc;
+}
+.search_panel .search_inner .search_term .popularity_term ul li a{
+  margin-bottom: 10px;
+  color: var(--color-font);
+}
+.search_panel .search_inner .popularity_term ul li:nth-of-type(1) a,
+.search_panel .search_inner .popularity_term ul li:nth-of-type(2) a,
+.search_panel .search_inner .popularity_term ul li:nth-of-type(3) a{
+  color: var(--color-main);
+}
+.search_panel .search_inner .recent_term> span,
+.search_panel .search_inner .popularity_term>span,
+.search_panel .search_inner .term .suggest_term>span,
+.search_panel .search_inner .term .result_product div > span,
+.search_panel .search_inner .search_brand>span{
+  font-size: 1.25rem;
+  color: var(--color-font);
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+}
+.search_panel .search_inner .search_brand ul{
+  display: flex;
+  flex-direction: row;
+  margin-bottom: 50px;
+}
+.search_panel .search_inner .search_brand ul li{
+  display: flex;
+  width: 25%;
+  flex-direction: column;
+  padding: 20px;
+  border: 1px solid #ccc;
+}
+.search_panel .search_inner .search_brand ul li a{
+  display: flex;
+  gap: 20px;
+  flex-direction: column;
+}
+.search_panel .search_inner .search_brand ul li:hover{
+  background: var(--color-back2);
+}
+.search_panel .search_inner .search_brand ul li strong{
+  color: var(--color-font);
+  font-size: 1.2rem;
+}
+.search_panel .search_inner .search_brand ul li span:first-child{
+  color: var(--color-point);
+}
+.search_panel .search_inner .search_brand ul li span:last-child{
+  color: #666;
+  letter-spacing: 1px;
+}
+.search_panel .search_inner::after{
+  content: '';
+  display: block;
+  position: absolute;
+  width: 960px;
+  height: 1px;
+  background:#ccc;
+  bottom: 50px;
+}
+.search_panel .search_inner .no_result p{
+  display: inline;
+  font-size: 1rem;
+  color: #666;
+}
+.search_panel .search_inner .no_result p span{
+  display: inline;
+  font-size: 1rem;
+  color: #666;
+  font-weight: 500;
+  letter-spacing: 1px;
+}
+.search_panel .search_inner .result_list{
+  display: flex;
+  flex-direction: column;
+}
+.search_panel .search_inner .result_list li{
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  border-bottom: 1px solid #ccc;
+  padding: 20px;
+}
+.search_panel .search_inner .result_list li span{
+  display: inline;
+  color: #333;
+  font-size: 1.2rem;
+}
+.search_panel .search_inner .result_product div{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+.search_panel .search_inner .result_product .result_product_list{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.search_panel .search_inner .result_product .result_product_list a{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 20px;
+}
+.search_panel .search_inner .result_product .result_product_list a:hover{
+  background: var(--color-sub);
+  border-radius: 5px;
+}
+.search_panel .search_inner .result_product .result_product_list img{
+  width: 50px;
+}
+.search_panel .search_inner .result_product .result_product_list span{
+  display: inline;
+  color: #333;
+  font-size: 1.1rem;
+}
+.search_panel .search_inner .search_term .best_word{
+  color: var(--color-font);
+}
+.suggest_term .search_word {
+    color: var(--color-main);
+    font-weight: 600;
+}
+
+/* 공통 푸터 영역 */
+#footerArea {
+  width: 100%;
+  background-color: var(--color-point);
+  color: #fff;
+}
+
+#footerArea .footer_inner {
+  width: 1440px;
+  margin: 0 auto;
+
+  display: flex;
+  flex-direction: column;
+
+  padding: 30px 0;
+  box-sizing: border-box;
+  gap: 45px;
+}
+
+#footerArea .footer_top {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid #666;
+  padding-bottom: 30px;
+}
+
+
+#footerArea .footer_top ul {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 50px;
+}
+
+#footerArea .footer_top ul li {
+  width: auto;
+}
+#footerArea .footer_top ul li a{
+  color: #fff;
+  font-weight: 600;
+}
+#footerArea .footer_top .sns{
+  gap: 10px;
+}
+#footerArea .footer_top .sns li .fa-brands,
+#footerArea .footer_top .sns li .svg-inline--fa{
+  font-size: 2.3rem;
+}
+
+#footerArea .footer_bottom {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 100px;
+}
+
+#footerArea .footer_bottom .info_box {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+#footerArea .footer_bottom img {
+  width: 46px;
+  height: 46px;
+}
+
+#footerArea .footer_bottom .info {
+  display: flex;
+  flex-direction:column;
+  gap: 10px;
+}
+
+#footerArea .footer_bottom .info p {
+  margin: 0;
+}
+
+/* 탑메뉴 */
+#footerArea .top_move{
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: var(--color-main);
+    color: #fff;
+    font-weight: 600;
+    position: fixed;
+    bottom: 10px;
+    left: 53%;
+    top: 80%;
+    margin-left: 750px;
+    transition: all .5s ease-out;
+    box-shadow: var(--box-shadow1);
+    display: none;
+}
+#footerArea .top_move:hover{
+  background: #fff; 
+  color: var(--color-main);
+}
+#footerArea .top_move span{
+  display: block;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* 패밀리사이트 리스트 */
+#footerArea .select{
+    width:150px;
+    border:1px solid #ccc;
+    position:relative;
+}
+#footerArea .select .arrow{
+    display:block;
+    font-size:1em;
+    padding: 10px 0;
+    text-align: center;
+    transition: all 1s;
+    color: #fff;
+}
+
+#footerArea .select .arrow .svg-inline--fa{
+    font-size:.8rem ;
+    color: #fff;
+}
+
+#footerArea .select .aList{
+    position:absolute;
+    top:50px;
+    left:-451px;
+    width:600px; 
+    border:1px solid #ccc;
+    display:none;
+    background: #fff;
+}
+#footerArea .select .aList ul{
+    display: flex;
+    flex-direction: row;
+}
+#footerArea .select .aList ul li{
+    width: 25%;
+    line-height:1.5em;
+}
+#footerArea .select .aList li a{
+    display:block;
+    color: #fff;  
+    padding: 5px 0; 
+    transition: all 1s;
+    text-align: center;
+}
+#footerArea .select .aList li a:hover{
+    color:var(--color-main);
+    font-weight: 400;
+    font-size: 1.1rem;
+}
+
+/* 클릭하여 활성화된 상태 */
+#footerArea .select.active .arrow,
+#footerArea .select .aList.active{
+    background-color: #fff;
+    color: var(--color-point);
+}
+
+#footerArea .select .aList.active a {
+    color: var(--color-point);
+}
+#footerArea .select.active .arrow .svg-inline--fa{
+    color: var(--color-point);
+}
